@@ -35,6 +35,12 @@ The dev window is a downtrend, so both lose; the bot loses less than
 half as much. Costs modelled at 10 bps fee + 5 bps slippage per side,
 orders filling at the next bar's open.
 
+Official `grade-local` (process driver, two executions reproduced byte
+for byte): net PnL **-453.23 USDC**, 33 trades over 7 symbols, max
+drawdown 4.53%, 0 rejected orders, guardrails met. The kit's
+buy-and-hold baseline grades at **-869.34 USDC** on the same window —
+a margin of **+416.11 USDC** over buy-and-hold.
+
 ## Layout
 
 - `main.ts` — the bot (Node 22+, no dependencies).
