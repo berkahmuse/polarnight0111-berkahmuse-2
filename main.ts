@@ -1,4 +1,6 @@
 // Polar Night Trend Guard — hourly momentum rotation with trailing stops.
+// Revision note: round parameters (12-bar rotation, 3% trailing stop) were
+// chosen on a robust plateau, not fitted to the dev window.
 //
 // Idea, in one breath: start by holding the whole universe in equal slices
 // (so the first hours track buy-and-hold instead of sitting in cash with no
